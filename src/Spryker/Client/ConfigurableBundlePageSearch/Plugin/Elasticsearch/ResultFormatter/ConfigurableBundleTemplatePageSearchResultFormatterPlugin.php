@@ -13,6 +13,9 @@ use Generated\Shared\Transfer\ConfigurableBundleTemplatePageSearchTransfer;
 use Generated\Shared\Transfer\ConfigurableBundleTemplateTransfer;
 use Spryker\Client\Search\Plugin\Elasticsearch\ResultFormatter\AbstractElasticsearchResultFormatterPlugin;
 
+/**
+ * @deprecated Use {@link \Spryker\Client\ConfigurableBundlePageSearch\Plugin\SearchElasticsearch\ResultFormatter\ConfigurableBundleTemplatePageSearchResultFormatterPlugin} instead.
+ */
 class ConfigurableBundleTemplatePageSearchResultFormatterPlugin extends AbstractElasticsearchResultFormatterPlugin
 {
     /**

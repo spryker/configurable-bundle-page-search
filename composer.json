@@ -27,12 +27,14 @@
         "spryker/propel": "*",
         "spryker/publisher": "*",
         "spryker/queue": "*",
+        "spryker/search-elasticsearch": "*",
         "spryker/store": "*",
         "spryker/testify": "*"
     },
     "suggest": {
         "spryker/elastica": "If you want to use search functionality from ConfigurableBundlePageSearchClient.",
-        "spryker/event": "If you want to use Event plugins, minimum required version: 2.1.0"
+        "spryker/event": "If you want to use Event plugins, minimum required version: 2.1.0",
+        "spryker/search-elasticsearch": "If you want to use search plugins."
     },
     "autoload": {
         "psr-4": {

@@ -10,6 +10,8 @@ namespace Spryker\Client\ConfigurableBundlePageSearch;
 use Generated\Shared\Transfer\ConfigurableBundleTemplatePageSearchRequestTransfer;
 use Spryker\Client\ConfigurableBundlePageSearch\Dependency\Client\ConfigurableBundlePageSearchToSearchClientInterface;
 use Spryker\Client\ConfigurableBundlePageSearch\Plugin\Elasticsearch\Query\ConfigurableBundleTemplatePageSearchQueryPlugin;
+use Spryker\Client\ConfigurableBundlePageSearch\ResultFormatter\ConfigurableBundleTemplatePageSearchResultFormatter;
+use Spryker\Client\ConfigurableBundlePageSearch\ResultFormatter\ConfigurableBundleTemplatePageSearchResultFormatterInterface;
 use Spryker\Client\Kernel\AbstractFactory;
 use Spryker\Client\Search\Dependency\Plugin\QueryInterface;
 
@@ -47,5 +49,10 @@ class ConfigurableBundlePageSearchFactory extends AbstractFactory
     public function getConfigurableBundleTemplatePageSearchQueryExpanderPlugins(): array
     {
         return $this->getProvidedDependency(ConfigurableBundlePageSearchDependencyProvider::PLUGINS_CONFIGURABLE_BUNDLE_TEMPLATE_PAGE_SEARCH_QUERY_EXPANDER);
+    }
+
+    public function createConfigurableBundleTemplatePageSearchResultFormatter(): ConfigurableBundleTemplatePageSearchResultFormatterInterface
+    {
+        return new ConfigurableBundleTemplatePageSearchResultFormatter();
     }
 }

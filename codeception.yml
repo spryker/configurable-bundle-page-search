@@ -1,6 +1,7 @@
 namespace: ConfigurableBundlePageSearch
 include:
     - tests/SprykerTest/Zed/ConfigurableBundlePageSearch
+    - tests/SprykerTest/Client/ConfigurableBundlePageSearch
 paths:
     tests: tests
     output: tests/_output
